@@ -11,6 +11,6 @@ Este proyecto desarrolla un pipeline de análisis de datos y un tablero de intel
 * **Margen Neto (%):** Ratio de eficiencia financiera por línea de producto.
 * **Estructura de Costos:** Distribución del costo operativo por canal (Físico vs. Digital).
 
-* <p align="center">
+<p align="center">
   <img src="Dashboard_Operaciones_page-0001.jpg" width="600" alt="Banner de presentación">
 </p>
