@@ -10,3 +10,7 @@ Este proyecto desarrolla un pipeline de análisis de datos y un tablero de intel
 * **Ingresos Totales & Utilidad Neta:** Análisis de margen bruto vs. utilidad real.
 * **Margen Neto (%):** Ratio de eficiencia financiera por línea de producto.
 * **Estructura de Costos:** Distribución del costo operativo por canal (Físico vs. Digital).
+
+* <p align="center">
+  <img src="Dashboard_Operaciones_page-0001.jpg" width="600" alt="Banner de presentación">
+</p>
